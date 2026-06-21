@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuddyEdits - Tamil Video Editor Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href=https://drive.google.com/file/d/1rkaxIyJg_bNmgoxfOI4iI9kH02uX5gzo/preview">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d0b42 100%);
+        }
+        .intro-video:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(153, 50, 204, 0.4);
+        }
+        .video-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(153, 50, 204, 0.3);
+        }
+        .nav-link:hover {
+            color: #d8b4fe;
+        }
+        .purple-glow {
+            text-shadow: 0 0 10px rgba(216, 180, 254, 0.7);
+        }
+        .scroll-down {
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-15px);}
+            60% {transform: translateY(-7px);}
+        }
+    </style>
+</head>
+<body class="gradient-bg text-white min-h-screen font-sans">
+    <!-- Navigation -->
+    <nav class="container mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+            <div class="text-2xl font-bold purple-glow">
+                <span class="text-purple-400">Guddy</span><span class="text-white">Edits</span>
+            </div>
+            <div class="flex space-x-6">
+                <a href="https://youtube.com" target="_blank" class="text-white hover:text-purple-300 transition text-xl">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" class="text-white hover:text-purple-300 transition text-xl">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://fiverr.com" target="_blank" class="text-white hover:text-purple-300 transition text-xl">
+                    <i class="fab fa-font-awesome-flag"></i>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+     <!-- Intro Video Section -->
+    <div class="container mx-auto px-6 py-8 md:py-12">
+        <div class="intro-video bg-gray-900/50 rounded-2xl overflow-hidden border border-purple-900/50 shadow-xl transition duration-300">
+            <div class="aspect-w-16 aspect-h-9">
+                <iframe class="w-full h-64 md:h-96" src="https://drive.google.com/file/d/1rkaxIyJg_bNmgoxfOI4iI9kH02uX5gzo/preview" frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen></iframe>
+            </div>
+            <div class="p-6 md:p-8 text-center">
+                <h3 class="text-xl md:text-2xl font-bold mb-2 text-purple-300">🎬 Welcome to GuddyEdits!</h3>
+                <p class="text-gray-300">Watch my intro to see my editing style in action</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="container mx-auto px-6 py-12 md:py-20 flex flex-col items-center text-center">
+        <h1 class="text-4xl md:text-6xl font-bold mb-6 purple-glow">
+            <span class="text-purple-400">Laugh</span> Out Loud <span class="text-purple-400">Tamil</span> Edits
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-300 mb-10 max-w-3xl">
+            Transforming ordinary videos into viral comedy gold with perfect timing and Tamil flavor
+        </p>
+        <div class="flex space-x-4">
+            <a href="#portfolio" class="bg-purple-600 hover:bg-purple-700 text-white px-8 py-3 rounded-full font-semibold transition transform hover:scale-105">
+                View My Work
+            </a>
+            <a href="#contact" class="border border-purple-400 hover:bg-purple-900/30 text-white px-8 py-3 rounded-full font-semibold transition transform hover:scale-105">
+                Get In Touch
+            </a>
+        </div>
+        <div class="mt-20 scroll-down">
+            <a href="#portfolio" class="text-purple-300 animate-bounce">
+                <i class="fas fa-chevron-down text-3xl"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="container mx-auto px-6 py-16">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center purple-glow">
+            Featured <span class="text-purple-400">Videos</span>
+        </h2>
+        
+        <!-- Premium Videos (First Row) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+            <!-- Video 1 (Premium) -->
+            <div class="video-card bg-gray-900 rounded-xl overflow-hidden transition duration-300">
+                <div class="aspect-w-16 aspect-h-9">
+                    <iframe class="w-full h-64 md:h-80" src="https://drive.google.com/file/d/1UjCdij8yVIoSVcDFiLUmk-lebhkPFM2x/preview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+            
+            <!-- Video 2 (Premium) -->
+            <div class="video-card bg-gray-900 rounded-xl overflow-hidden transition duration-300">
+                <div class="aspect-w-16 aspect-h-9">
+                    <iframe class="w-full h-64 md:h-80" src="https://drive.google.com/file/d/1AgRhfQioRKqX0DM0Yd2SrnwCgoiMoqBV/preview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+            
+            <!-- Video 3 (Premium) -->
+            <div class="video-card bg-gray-900 rounded-xl overflow-hidden transition duration-300">
+                <div class="aspect-w-16 aspect-h-9">
+                    <iframe class="w-full h-64 md:h-80" src="https://drive.google.com/file/d/1Hu8vd59UaLn2Tb5rqmZpxuw8pUDdsNo2/preview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Regular Videos (Second Row) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Video 4 -->
+            <div class="video-card bg-gray-900 rounded-xl overflow-hidden transition duration-300">
+                <div class="aspect-w-16 aspect-h-9">
+                    <iframe class="w-full h-64 md:h-80" src="https://drive.google.com/file/d/1Xss46_wmeW6K9VeyHIy3_1epp-C4h3mK/preview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+            
+            <!-- Video 5 -->
+            <div class="video-card bg-gray-900 rounded-xl overflow-hidden transition duration-300">
+                <div class="aspect-w-16 aspect-h-9">
+                    <iframe class="w-full h-64 md:h-80" src="https://drive.google.com/file/d/1KTZcW5Fj8En7v4WfZbPnFRBoopg1jjtx/preview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+            
+            <!-- Video 6 -->
+            <div class="video-card bg-gray-900 rounded-xl overflow-hidden transition duration-300">
+                <div class="aspect-w-16 aspect-h-9">
+                    <iframe class="w-full h-64 md:h-80" src="https://drive.google.com/file/d/1i4PFJfi7skjJ54oYBdfeExEhZ3iSwKWJ/preview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+        
+        <!-- View More Button -->
+        <div class="text-center mt-16">
+            <button id="load-more" class="border border-purple-400 hover:bg-purple-900/30 text-white px-8 py-3 rounded-full font-semibold transition transform hover:scale-105">
+                Load More Videos
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container mx-auto px-6 py-16 bg-gray-900/50 rounded-xl my-12">
+        <div class="flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-8 md:mb-0 md:pr-12">
+                <img src="https://iili.io/FOIJkFe.th.jpg" alt="FOIJkFe.th.jpg"" alt="Guddy at work" class="rounded-xl shadow-xl w-full h-auto">
+            </div>
+            <div class="md:w-1/2">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6 purple-glow">
+                    About <span class="text-purple-400">Guddy</span>
+                </h2>
+                <p class="text-gray-300 mb-4">
+                    Hey there! I'm Guddy, a passionate Tamil video editor specializing in creating laugh-out-loud content that resonates with Tamil audiences worldwide.
+                </p>
+                <p class="text-gray-300 mb-4">
+                    With over 4 years of experience in video editing, I've mastered the art of comedic timing, meme culture, and viral content creation. My edits blend traditional Tamil humor with modern internet trends.
+                </p>
+                <p class="text-gray-300 mb-6">
+                    I work with Premiere Pro, After Effects, and Filmora to create engaging content for YouTubers, influencers, and brands looking to add humor to their videos.
+                </p>
+                <div class="flex flex-wrap gap-3 mb-6">
+                    <span class="bg-purple-900/50 text-purple-300 px-3 py-1 rounded-full text-sm">Premiere Pro</span>
+                    <span class="bg-purple-900/50 text-purple-300 px-3 py-1 rounded-full text-sm">After Effects</span>
+                    <span class="bg-purple-900/50 text-purple-300 px-3 py-1 rounded-full text-sm">Filmora</span>
+                   
+                </div>
+                <a href="#contact" class="bg-purple-600 hover:bg-purple-700 text-white px-8 py-3 rounded-full font-semibold inline-block transition transform hover:scale-105">
+                    Work With Me
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="container mx-auto px-6 py-16 my-12">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center purple-glow">
+            Client <span class="text-purple-400">Testimonials</span>
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-gray-900/50 p-8 rounded-xl border border-purple-900/50">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 rounded-full bg-purple-600 flex items-center justify-center text-xl font-bold mr-4">P</div>
+                    <div>
+                        <h4 class="font-semibold">prsad_prasad</h4>
+                        <p class="text-purple-300 text-sm">Team Rectitude</p>
+                    </div>
+                </div>
+                <p class="text-gray-300">
+                    "What a person to work with , he is excellent and he does his own research aprt from what we give. keep it up. exceptional work"
+                </p>
+            </div>
+            <div class="bg-gray-900/50 p-8 rounded-xl border border-purple-900/50">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 rounded-full bg-purple-600 flex items-center justify-center text-xl font-bold mr-4">R</div>
+                    <div>
+                        <h4 class="font-semibold">Rio</h4>
+                        <p class="text-purple-300 text-sm">Youtuber</p>
+                    </div>
+                </div>
+                <p class="text-gray-300">
+                    "My boring video became comedy gold thanks to Guddy's edits! In just three months, his changes made my channel grow by 200%. The meme references are always spot on."
+                </p>
+            </div>
+            <div class="bg-gray-900/50 p-8 rounded-xl border border-purple-900/50">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 rounded-full bg-purple-600 flex items-center justify-center text-xl font-bold mr-4">K</div>
+                    <div>
+                        <h4 class="font-semibold">Karthik</h4>
+                        <p class="text-purple-300 text-sm">Youtuber</p>
+                    </div>
+                </div>
+                <p class="text-gray-300">
+                    "I gave Guddy a rough idea, and he made it funny. His creativity, timing, and memes are simply unmatched."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container mx-auto px-6 py-16">
+        <div class="bg-gray-900/50 rounded-xl p-8 md:p-12 border border-purple-900/50">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 purple-glow">
+                    Let's <span class="text-purple-400">Work Together</span>
+                </h2>
+                <p class="text-gray-300 max-w-2xl mx-auto">
+                    Ready to make your content funnier and more engaging? Fill out the form below and I'll get back to you within 24 hours!
+                </p>
+            </div>
+            <form class="max-w-2xl mx-auto" action="https://formsubmit.co/guddyedits007@gmail.com" method="POST">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label for="name" class="block text-gray-300 mb-2">Your Name</label>
+                        <input type="text" id="name" name="name" required class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-purple-600">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-gray-300 mb-2">Email Address</label>
+                        <input type="email" id="email" name="email" required class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-purple-600">
+                    </div>
+                </div>
+                <div class="mb-6">
+                    <label for="subject" class="block text-gray-300 mb-2">Subject</label>
+                    <input type="text" id="subject" name="subject" required class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-purple-600">
+                </div>
+                <div class="mb-6">
+                    <label for="message" class="block text-gray-300 mb-2">Your Message</label>
+                    <textarea id="message" name="message" rows="5" required class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-purple-600"></textarea>
+                </div>
+                <div class="text-center">
+                    <button type="submit" class="bg-purple-600 hover:bg-purple-700 text-white px-10 py-4 rounded-full font-semibold transition transform hover:scale-105">
+                        Send Message
+                    </button>
+                </div>
+             </form>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900/80 py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-2xl font-bold mb-6 md:mb-0 purple-glow">
+                    <span class="text-purple-400">Guddy</span><span class="text-white">Edits</span>
+                </div>
+                <div class="flex space-x-6 mb-6 md:mb-0">
+                    <a href="#" class="text-gray-400 hover:text-purple-400 transition text-xl">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-purple-400 transition text-xl">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-purple-400 transition text-xl">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-purple-400 transition text-xl">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+                <div class="text-gray-400 text-sm">
+                   Guddyedits ❤️ Made with love
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Load more videos functionality
+        const loadMoreBtn = document.getElementById('load-more');
+        const portfolioSection = document.getElementById('portfolio');
+        
+        loadMoreBtn.addEventListener('click', () => {
+            // In a real implementation, this would load more videos via AJAX
+            // For this demo, we'll just add placeholder videos
+            
+            const newVideos = `
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8" id="additional-videos">
+                    <!-- Video 7 -->
+                    <div class="video-card bg-gray-900 rounded-xl overflow-hidden transition duration-300">
+                        <div class="aspect-w-16 aspect-h-9">
+                            <iframe class="w-full h-64 md:h-80" src="https://drive.google.com/file/d/1DNXVH2wbg4yt9P3ZY5tkCHhygAlE69G5/preview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 8 -->
+                    <div class="video-card bg-gray-900 rounded-xl overflow-hidden transition duration-300">
+                        <div class="aspect-w-16 aspect-h-9">
+                            <iframe class="w-full h-64 md:h-80" src="https://drive.google.com/file/d/1Xf6uotUTOtJ-ibqYER97_-Bxgbujsnze/preview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 9 -->
+                    <div class="video-card bg-gray-900 rounded-xl overflow-hidden transition duration-300">
+                        <div class="aspect-w-16 aspect-h-9">
+                            <iframe class="w-full h-64 md:h-80" src="https://drive.google.com/file/d/1YW--nX6bgJ9pUIyLSnjBS_0YMOiNoMOu/preview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 10 -->
+                    <div class="video-card bg-gray-900 rounded-xl overflow-hidden transition duration-300">
+                        <div class="aspect-w-16 aspect-h-9">
+                            <iframe class="w-full h-64 md:h-80" src="https://drive.google.com/file/d/1Dg8GIxKWzwq2MR18W-VmyNfHrWh7XK_1/preview" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 11 -->
+                    <div class="video-card bg-gray-900 rounded-xl overflow-hidden transition duration-300">
+                        <div class="aspect-w-16 aspect-h-9">
+                            <iframe class="w-full h-64 md:h-80" src="https://drive.google.com/file/d/1RUQ-CD-einLz5qeTSSV3583h-q64U1cN/preview" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 12 -->
+                    <div class="video-card bg-gray-900 rounded-xl overflow-hidden transition duration-300">
+                        <div class="aspect-w-16 aspect-h-9">
+                            <iframe class="w-full h-64 md:h-80" src="" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            portfolioSection.insertAdjacentHTML('beforeend', newVideos);
+            loadMoreBtn.textContent = 'No More Videos';
+            loadMoreBtn.disabled = true;
+            loadMoreBtn.classList.remove('hover:scale-105', 'hover:bg-purple-900/30');
+            loadMoreBtn.classList.add('cursor-not-allowed', 'opacity-50');
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
